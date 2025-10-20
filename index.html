@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes in the Room - A Mental Health Journey</title>
+    <meta name="description" content="A narrative game about loneliness, mental health, and finding balance in the quiet moments. Experience a journey of self-discovery through daily choices and nightly reflections.">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app"></div>
+
+    <!-- Core modules -->
+    <script type="module" src="js/config/constants.js"></script>
+    <script type="module" src="js/config/events.js"></script>
+    <script type="module" src="js/config/echoes.js"></script>
+    <script type="module" src="js/config/endings.js"></script>
+    <script type="module" src="js/config/factCards.js"></script>
+    
+    <script type="module" src="js/core/EmotionEngine.js"></script>
+    <script type="module" src="js/core/EventSelector.js"></script>
+    <script type="module" src="js/core/EchoGenerator.js"></script>
+    <script type="module" src="js/core/GameState.js"></script>
+    
+    <script type="module" src="js/utils/storage.js"></script>
+    
+    <script type="module" src="js/components/ui/Button.js"></script>
+    <script type="module" src="js/components/ui/EmotionMeter.js"></script>
+    <script type="module" src="js/components/ui/EventCard.js"></script>
+    <script type="module" src="js/components/ui/EchoCard.js"></script>
+    <script type="module" src="js/components/ui/FactCard.js"></script>
+    
+    <script type="module" src="js/components/minigames/BreathingGame.js"></script>
+    <script type="module" src="js/components/minigames/CoffeeGame.js"></script>
+    <script type="module" src="js/components/minigames/JournalingGame.js"></script>
+    
+    <script type="module" src="js/components/screens/WelcomeScreen.js"></script>
+    <script type="module" src="js/components/screens/IntroScreen.js"></script>
+    <script type="module" src="js/components/screens/MorningScreen.js"></script>
+    <script type="module" src="js/components/screens/NightScreen.js"></script>
+    <script type="module" src="js/components/screens/EndingScreen.js"></script>
+    
+    <!-- Main app -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
