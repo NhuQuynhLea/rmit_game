@@ -77,6 +77,9 @@ export class GameStateManager {
       throw new Error('Action not found');
     }
 
+    // Capture emotions BEFORE applying effects
+    const emotionBeforeAction = { ...this.state.emotions };
+
     // Apply emotion effects
     this.state.emotions = EmotionEngine.applyEffects(
       this.state.emotions,
@@ -92,7 +95,7 @@ export class GameStateManager {
       morningEventId: this.state.currentEvent.id,
       morningActionId: actionId,
       echoes: [],
-      emotionAtStart: { ...this.state.emotions },
+      emotionAtStart: emotionBeforeAction,
       emotionAtEnd: { ...this.state.emotions },
       tagsCollected: [...action.tags],
     };

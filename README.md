@@ -1,7 +1,7 @@
 # Echoes in the Room - Vanilla JS Version
 
 **A narrative game confronting the silent epidemic of mental health struggles and loneliness in modern society.**
-
+YOUTUBE LINK: https://youtu.be/3V1RoDRSh5I
 ---
 
 ## 🚨 The Critical Issue We're Addressing
